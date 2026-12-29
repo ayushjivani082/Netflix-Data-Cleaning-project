@@ -15,6 +15,12 @@
 [![Platform](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/)
 [![Dataset](https://img.shields.io/badge/Dataset-Netflix%20Titles-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://www.kaggle.com/)
 
+
+
+
+screen shot link:https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/ca17e6e73bf987927c8de7aa36aa6c0cf23f5fc9/netflix.cleaned/screen%20shot
+
+
 ## 📌 Project Overview
 
 This project documents the cleaning and preparation of the **Netflix
