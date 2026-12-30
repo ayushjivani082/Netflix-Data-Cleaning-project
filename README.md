@@ -1,9 +1,6 @@
 [README.md](https://github.com/user-attachments/files/37000079/README.md)
 # Netflix-Data-Cleaning-project
 
-[README.md](https://github.com/user-attachments/files/36956551/README.md)
-# 🎬 Netflix Data Cleaning Project
-
 ```{=html}
 <p align="center">
 ```
@@ -115,7 +112,6 @@ analysis shows that Movies are more numerous than TV Shows.
 [![Dataset](https://img.shields.io/badge/Dataset-Netflix%20Titles-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://www.kaggle.com/)
 
 
-## 📌 Project Overview
 
 This project documents the cleaning and preparation of the **Netflix
 Movies and TV Shows** dataset. The work was carried out in Microsoft
