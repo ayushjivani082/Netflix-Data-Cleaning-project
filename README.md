@@ -1,6 +1,14 @@
 [README.md](https://github.com/user-attachments/files/37000079/README.md)
 # Netflix-Data-Cleaning-project
 
+
+
+week-1 [CLEANED DATA NETFLIX] LINK :
+
+week2 [FORMULA ANALYES FOLDER] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/b5823100ae1bad664ea2233ad5bc2499bcc945c7/Netflix%20Formula%20Analyes
+
+
+
 [![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![Platform](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/)
 [![Dataset](https://img.shields.io/badge/Dataset-Netflix%20Titles-E50914?style=for-the-badge&logo=netflix&logoColor=white)](https://www.kaggle.com/)
