@@ -3,7 +3,7 @@
 
 
 
-week-1 [CLEANED DATA NETFLIX] LINK :
+week-1 [CLEANED DATA NETFLIX] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/492aa4e94020af6ab7284f21fd121413a7461f59/netflix.cleaned
 
 week2 [FORMULA ANALYES FOLDER] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/b5823100ae1bad664ea2233ad5bc2499bcc945c7/Netflix%20Formula%20Analyes
 
