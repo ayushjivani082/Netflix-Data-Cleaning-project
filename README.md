@@ -5,9 +5,9 @@
 
 week-1 [CLEANED DATA NETFLIX] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/492aa4e94020af6ab7284f21fd121413a7461f59/netflix.cleaned
 
-week2 [FORMULA ANALYES FOLDER] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/b5823100ae1bad664ea2233ad5bc2499bcc945c7/Netflix%20Formula%20Analyes
+week-2 [FORMULA ANALYES FOLDER] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/b5823100ae1bad664ea2233ad5bc2499bcc945c7/Netflix%20Formula%20Analyes
 
-
+WEEK-3 [DATA VISUALISE ] LINK : https://github.com/ayushjivani082/Netflix-Data-Cleaning-project/tree/48b2ed5034c2c957c857838aeaebfe7568561338/Netflix%20Visualise%20Data 
 
 [![Tool](https://img.shields.io/badge/Tool-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 [![Platform](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/)
